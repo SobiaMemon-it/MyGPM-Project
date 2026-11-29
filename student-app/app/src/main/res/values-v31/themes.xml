@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The system splash is mandatory from API 31 and cannot be removed, so it is
+  styled to match the in-app animated splash instead of fighting it: same
+  purple, same mark. The result is one continuous branded moment rather than
+  white -> purple -> logo.
+
+  Deliberately no androidx.core:core-splashscreen dependency. The three
+  platform attributes below are all that is needed, and avoiding the library
+  keeps this a resource-only change with no new Gradle dependency to resolve.
+-->
+<resources>
+    <style name="Theme.StudentAppGPM" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_window_background</item>
+        <item name="android:windowSplashScreenBackground">@color/splashBackground</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_mark</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/splashBackground</item>
+        <!--
+          Let the animated splash own the first frame rather than exiting the
+          system splash the instant it is dismissed. Without this the hand-off
+          to Compose can flash.
+        -->
+        <item name="android:windowSplashScreenAnimationDuration">400</item>
+    </style>
+</resources>

@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+.env
+.env.*
+!.env.example
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Release signing material. The keystore and its passwords must never be committed:
+# whoever holds them can ship updates that replace the installed app.
+keystore/
+*.jks
+*.keystore

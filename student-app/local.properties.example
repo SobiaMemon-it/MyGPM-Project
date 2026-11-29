@@ -1,0 +1,4 @@
+# Copy this file to local.properties and replace the placeholders locally.
+# local.properties is ignored by Git. Use only a Supabase publishable/anon key.
+MYGPM_SUPABASE_URL=https://your-project.supabase.co
+MYGPM_SUPABASE_PUBLISHABLE_KEY=your-publishable-key

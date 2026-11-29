@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Base theme. windowBackground matches the brand purple so the launcher never
+      shows white between tapping the icon and Compose's first frame. On API 31
+      and above, res/values-v31/themes.xml adds the system splash attributes.
+    -->
+    <style name="Theme.StudentAppGPM" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_window_background</item>
+    </style>
+</resources>

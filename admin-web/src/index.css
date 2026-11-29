@@ -1,0 +1,86 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #202b3c;
+    background: #f3f5fb;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply m-0 min-h-screen;
+    background: #f3f5fb;
+    color: #202b3c;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: #dbe7ff;
+    color: #2448bb;
+  }
+}
+
+@layer components {
+  .page-container {
+    @apply px-5 py-6 sm:px-7 lg:px-8 lg:py-7;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold tracking-tight sm:text-3xl;
+    color: #202b3c;
+  }
+
+  .page-subtitle {
+    @apply mt-1 text-sm leading-6;
+    color: #718096;
+  }
+
+  .panel {
+    @apply rounded-2xl border bg-white;
+    border-color: #e5e9f2;
+    box-shadow: 0 2px 8px rgba(36, 57, 94, 0.025);
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+    background: #3b63ed;
+  }
+
+  .primary-button:hover {
+    background: #2f52d5;
+  }
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd4e3;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a7b5cc;
+}
